@@ -1,0 +1,99 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Elpolini AI Quant Research banner</title>
+  <desc id="desc">Dark quant and AI themed banner with trading candles, neural nodes, grids and gradient typography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.46" stop-color="#081426"/>
+      <stop offset="1" stop-color="#101326"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(248 92) rotate(44) scale(396 216)">
+      <stop stop-color="#00F5D4" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(992 308) rotate(146) scale(414 240)">
+      <stop stop-color="#7C3AED" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="78" y1="96" x2="760" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0FBFC"/>
+      <stop offset="0.45" stop-color="#00F5D4"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="610" y1="304" x2="1190" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F5D4"/>
+      <stop offset="0.52" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <filter id="softGlow" x="-80" y="-80" width="1440" height="580" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <pattern id="fineGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#E2E8F0" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="420" rx="34" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="34" fill="url(#grid)"/>
+  <rect width="1280" height="420" rx="34" fill="url(#fineGrid)"/>
+  <rect width="1280" height="420" rx="34" fill="url(#glowA)"/>
+  <rect width="1280" height="420" rx="34" fill="url(#glowB)"/>
+
+  <path d="M34 342 C184 302 270 348 394 294 C525 237 564 292 690 224 C802 164 889 180 992 122 C1070 78 1142 86 1220 54" stroke="#E2E8F0" stroke-opacity="0.12" stroke-width="2"/>
+  <path d="M0 318 C160 284 250 340 390 272 C530 204 590 286 742 196 C872 119 985 146 1088 82 C1156 39 1213 42 1280 30" stroke="url(#lineGrad)" stroke-width="4" filter="url(#softGlow)"/>
+  <path d="M0 318 C160 284 250 340 390 272 C530 204 590 286 742 196 C872 119 985 146 1088 82 C1156 39 1213 42 1280 30" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+
+  <g opacity="0.96">
+    <line x1="652" y1="252" x2="652" y2="330" stroke="#00F5D4" stroke-width="3"/>
+    <rect x="641" y="278" width="22" height="34" rx="4" fill="#00F5D4"/>
+    <line x1="697" y1="216" x2="697" y2="310" stroke="#F43F5E" stroke-width="3"/>
+    <rect x="686" y="236" width="22" height="50" rx="4" fill="#F43F5E"/>
+    <line x1="742" y1="176" x2="742" y2="276" stroke="#00F5D4" stroke-width="3"/>
+    <rect x="731" y="204" width="22" height="48" rx="4" fill="#00F5D4"/>
+    <line x1="787" y1="158" x2="787" y2="248" stroke="#00F5D4" stroke-width="3"/>
+    <rect x="776" y="178" width="22" height="42" rx="4" fill="#00F5D4"/>
+    <line x1="832" y1="132" x2="832" y2="234" stroke="#F43F5E" stroke-width="3"/>
+    <rect x="821" y="152" width="22" height="54" rx="4" fill="#F43F5E"/>
+    <line x1="877" y1="116" x2="877" y2="212" stroke="#00F5D4" stroke-width="3"/>
+    <rect x="866" y="138" width="22" height="44" rx="4" fill="#00F5D4"/>
+  </g>
+
+  <g opacity="0.86" filter="url(#softGlow)">
+    <line x1="985" y1="248" x2="1068" y2="200" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="985" y1="248" x2="1078" y2="288" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="1068" y1="200" x2="1144" y2="242" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="1078" y1="288" x2="1144" y2="242" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="2"/>
+    <line x1="1068" y1="200" x2="1114" y2="154" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="2"/>
+    <line x1="1114" y1="154" x2="1144" y2="242" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="2"/>
+    <circle cx="985" cy="248" r="10" fill="#00F5D4"/>
+    <circle cx="1068" cy="200" r="12" fill="#38BDF8"/>
+    <circle cx="1078" cy="288" r="11" fill="#A78BFA"/>
+    <circle cx="1144" cy="242" r="14" fill="#00F5D4"/>
+    <circle cx="1114" cy="154" r="9" fill="#A78BFA"/>
+  </g>
+
+  <g>
+    <text x="76" y="118" fill="#94A3B8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4">AI RESEARCH | QUANT SYSTEMS | AUTOMATION</text>
+    <text x="72" y="190" fill="url(#titleGrad)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-2">elpolini</text>
+    <text x="76" y="238" fill="#E2E8F0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Building intelligent tools for market data, trading research and agentic workflows.</text>
+    <text x="78" y="288" fill="#CBD5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21">Python  -  Streamlit  -  yfinance  -  Data Engineering  -  Quant Research</text>
+  </g>
+
+  <g transform="translate(78 326)">
+    <rect x="0" y="0" width="158" height="38" rx="19" fill="#0F172A" stroke="#00F5D4" stroke-opacity="0.55"/>
+    <text x="22" y="25" fill="#BFFCF2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">ETF DATA LAB</text>
+    <rect x="176" y="0" width="160" height="38" rx="19" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="199" y="25" fill="#C7EEFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">AI WORKFLOWS</text>
+    <rect x="354" y="0" width="154" height="38" rx="19" fill="#0F172A" stroke="#A78BFA" stroke-opacity="0.55"/>
+    <text x="379" y="25" fill="#E9D5FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">QUANT TOOLS</text>
+  </g>
+
+  <rect x="1.5" y="1.5" width="1277" height="417" rx="32.5" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="3"/>
+</svg>
